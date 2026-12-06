@@ -1,110 +1,208 @@
 # Hi, I'm Varun Kumar Medi 👋
-👨‍💻 **Software Engineer** | 🤝 **Collaborative Problem Solver** | 🔬 **AI & Data Enthusiast**
----
 
-**📞 (217) 761-7869** | [varunkumarmedi9@gmail.com](mailto:varunkumarmedi9@gmail.com) | [LinkedIn](https://www.linkedin.com/in/varunmedi/) | [GitHub](https://github.com/varunmedi) | [LeetCode](https://leetcode.com/u/varunmedi/)
+**🤖 Generative AI Engineer | 🧠 Machine Learning Engineer | 🔍 LLM & RAG Engineer**
 
----
-### About Me
-I’m a Software Engineer with **5.7 years of experience** designing and developing **scalable full-stack applications** using **Java, Spring Boot, and modern front-end frameworks** in fast-paced Agile environments. I specialize in building **RESTful APIs, microservices**, and **cloud-native solutions** that power enterprise platforms across fintech, banking, automotive, insurance, and e-commerce domains.
-
-I have hands-on experience with **Google Cloud Platform (GCP), AWS, and Azure**, designing distributed data processing pipelines, optimizing performance, and applying best practices in infrastructure, data modeling, and operational excellence. I own end-to-end responsibility for code reviews, testing, CI/CD automation, monitoring, alerting, logging, and production support while collaborating closely with product managers, stakeholders, and cross-functional teams to deliver high-impact features with measurable business outcomes.
-
-Currently, I hold a **Master’s in Computer Science** from the **University of Illinois Springfield**, with a focus on AI, ML, and advanced backend systems.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varunmedi/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varunmedi)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/varunmedi/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varunaiworks@gmail.com)
 
 ---
-### 🚀 Experience Highlights
-- Designed and implemented **15+ reusable React.js components** for AI-powered personal finance dashboards, expense trackers, and investment visualizations at Tech Tammina (Frigate), integrated with Spring Boot microservices and Hibernate, reducing API latency by **35%** and speeding rollout by **30%**.
-- Developed and optimized **RESTful APIs** for real-time financial data integration with PostgreSQL and MongoDB, achieving **99.5% uptime** and improving response times by **20%** through query tuning and Redis caching.
-- Built and maintained **20+ reusable React.js UI components** for Lloyds Banking Group’s Business Intelligence Marketplace, reducing API response times by **40%**, accelerating feature development by **35%**, and enhancing data accessibility for 10,000+ employees.
-- Led cloud modernization efforts, migrating **15+ applications** from Pivotal Cloud Foundry (PCF) to **Google Cloud Platform (GCP)** at Ford Motor Company, reducing infrastructure costs by **30%** and doubling system scalability.
-- Architected near real-time pipelines and event-driven systems using **Kafka, GCP Pub/Sub, Dataflow, RabbitMQ, and Redis caching**, achieving up to **40% higher throughput** for critical financial and analytics workflows.
-- Automated CI/CD and release workflows using **Jenkins, Tekton, GitHub Actions, Docker, Kubernetes, and Terraform**, reducing release cycles by **25–30%** and improving deployment reliability.
-- Strengthened production stability and security through monitoring, alerting, and logging with **Splunk, Dynatrace, Grafana**, and resolved 100+ vulnerabilities using **SonarQube, FOSSA, and Checkmarx**, consistently achieving **95% code coverage** and ensuring compliance with GDPR, PCI-DSS, and industry standards.
-- Delivered full-stack solutions across fintech, banking, automotive, and insurance domains, including real-time analytics, payment calculators, self-service portals, and AI-driven recommendations using modern cloud services and best practices in Agile/Scrum environments.
+
+## 👨‍💻 About Me
+
+I'm a **Generative AI / Machine Learning Engineer with around 6 years of experience** designing and developing AI-powered solutions across engineering, automotive, healthcare document processing, and enterprise analytics.
+
+I specialize in building **LLM-powered applications, Retrieval-Augmented Generation (RAG) pipelines, predictive machine learning models, and intelligent document processing systems**. My work spans the complete AI development lifecycle, from data exploration and feature engineering to model training, evaluation, API integration, and cloud deployment.
+
+I have hands-on experience with **Python, SQL, PySpark, OpenAI, LangChain, LangGraph, Hugging Face, FAISS, OpenSearch, and pgvector**, as well as cloud and MLOps technologies including **AWS, Azure, GCP, MLflow, Docker, and Kubernetes**. I'm particularly interested in building grounded, explainable, and reliable AI systems that solve real-world business problems.
+
+I hold a **Master of Science in Computer Science** from the **University of Illinois Springfield**, with a focus on artificial intelligence, machine learning, natural language processing, and advanced computing systems.
 
 ---
-### 💡 Projects
-- [**BuildEstate**](https://github.com/varunmedi/real-estate-website) – AI-powered real estate platform with advanced property search, JWT authentication, and OpenAI-driven recommendations for market trend analysis and ROI prediction.
-- [**Bank Marketing Data Analysis**](https://github.com/varunmedi/bank-marketing-data-analysis) – Customer subscription prediction using custom KNN/Decision Tree models and advanced feature engineering.
-- [**Reddit Search Engine**](https://github.com/varunmedi/reddit-search-engine) – Multithreaded crawler (PRAW) and PyLucene-based search over 1M+ posts, with custom ranking algorithms.
-- [**Signatureless Ransomware Detection**](https://github.com/varunmedi/signatureless-ransomware-detection) – Windows minifilter driver leveraging behavioral analysis for real-time, kernel-level ransomware detection.
+
+## 🎯 Areas of Expertise
+
+- **Generative AI & LLMs:** LLM orchestration, prompt engineering, contextual question answering, and conversational AI.
+- **RAG & Knowledge Retrieval:** Document ingestion, chunking, embeddings, semantic search, hybrid retrieval, reranking, and Graph RAG.
+- **Machine Learning:** Predictive modeling, classification, feature engineering, hyperparameter optimization, and model evaluation.
+- **Deep Learning & NLP:** Transformers, BERT, neural networks, text classification, named entity recognition, and semantic representations.
+- **Computer Vision & Document AI:** CNNs, object detection, OCR, image preprocessing, and document information extraction.
+- **Data Engineering & MLOps:** Distributed data processing, experiment tracking, model serving, CI/CD, and cloud-based AI workflows.
+- **AI Evaluation & Explainability:** LLM observability, retrieval evaluation, SHAP, LIME, and reproducible experimentation.
 
 ---
-### 🎓 Education
-**University of Illinois Springfield**  
-**Masters in Computer Science**  
-_Aug 2024 – Dec 2025_  
-**Coursework:** ML, Neural Networks, NLP, Reinforcement Learning, Advanced DB, Web Design, Data Visualization, Computer Networking
 
-**Andhra University**  
-**Bachelors in Computer Science**  
-_Jun 2017 – May 2021_
+## 🚀 Professional Experience
+
+### Exelon — Generative AI Engineer
+*Chicago, IL | Feb 2025 – Present*
+
+**Intelligent Engineering Knowledge Discovery & Predictive Maintenance Solution**
+
+- Designed RAG pipelines with **LangChain, FAISS, OpenSearch, and pgvector** to enable semantic search over engineering manuals and maintenance records.
+- Integrated **OpenAI GPT-4** and **LangGraph** to develop grounded conversational question-answering workflows with modular retrieval and response generation.
+- Explored **Graph RAG and Neo4j** for connecting equipment, components, maintenance incidents, and technical documentation.
+- Developed predictive maintenance models with **Scikit-learn, XGBoost, LightGBM, and Random Forest** using equipment telemetry and historical maintenance data.
+- Processed large-scale engineering datasets using **Apache Spark, PySpark, Python, and SQL**.
+- Used **LangSmith, SHAP, LIME, and MLflow** for LLM observability, model explainability, evaluation, and experiment tracking.
+- Integrated AI capabilities through **FastAPI and REST APIs**, supported by AWS services and CI/CD workflows.
+
+### Ford Motor Company — Machine Learning Engineer
+*Chennai, India | Oct 2021 – Jul 2024*
+
+**Automotive Warranty Intelligence & Predictive Claims Risk Management**
+
+- Developed classification models using **XGBoost, LightGBM, CatBoost, Random Forest, and Logistic Regression** to assess warranty claims risk.
+- Engineered predictive features from vehicle service histories, repair frequency, dealership behavior, and historical claims.
+- Built distributed data preparation workflows using **Apache Spark, PySpark, Python, and SQL**.
+- Applied **BERT, Hugging Face Transformers, and Sentence Transformers** to process customer complaints and technician repair notes.
+- Built semantic search prototypes using **FAISS and OpenSearch** to retrieve contextually similar warranty investigations.
+- Optimized and evaluated models using **Optuna, cross-validation, AUC-ROC, precision, recall, F1-score, SHAP, and LIME**.
+- Integrated models through **FastAPI, Docker, AWS, MLflow, Redis, and Celery** to support inference and background processing.
+
+### State Farm Insurance — Data Scientist / ML Engineer
+*Hyderabad, India | Nov 2020 – Sep 2021*
+
+**Healthcare Document Intelligence & Medical Image Processing Platform**
+
+- Developed image classification experiments using **TensorFlow, Keras, CNNs, and OpenCV**.
+- Explored object detection and localization using **YOLO and Faster R-CNN**.
+- Processed scanned clinical documents and extracted structured information using **OCR, Azure Cognitive Services, and Azure Document Intelligence**.
+- Applied **spaCy, NLTK, BERT, and Hugging Face Transformers** for medical terminology extraction and contextual document classification.
+- Created semantic retrieval prototypes using **Sentence Transformers and FAISS**.
+- Supported reproducible model experiments and inference APIs using **PyTorch, MLflow, PySpark, Flask, and FastAPI**.
 
 ---
-### 🛠️ Tech Stack
-#### Languages & Databases
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+## 💡 Featured GitHub Projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [**BuildEstate**](https://github.com/varunmedi/real-estate-website) | AI-powered real estate platform with property search, JWT authentication, and OpenAI-driven recommendations for market trends and ROI prediction. | OpenAI, AI recommendations, JWT |
+| [**Bank Marketing Data Analysis**](https://github.com/varunmedi/bank-marketing-data-analysis) | Customer subscription prediction using custom KNN and Decision Tree models with feature engineering. | Python, KNN, Decision Trees, ML |
+| [**Reddit Search Engine**](https://github.com/varunmedi/reddit-search-engine) | Multithreaded crawler and search engine indexing over 1M Reddit posts with custom ranking algorithms. | Python, PRAW, PyLucene, Information Retrieval |
+| [**Signatureless Ransomware Detection**](https://github.com/varunmedi/signatureless-ransomware-detection) | Windows minifilter driver using behavioral analysis for real-time, kernel-level ransomware detection. | Windows Drivers, Behavioral Analysis, Cybersecurity |
+
+---
+
+## 🛠️ Technical Stack
+
+### Programming & Data Analysis
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-#### Frameworks & Tools
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-FF6F00?style=for-the-badge)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-#### Cloud, DevOps & Data
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Pivotal Cloud Foundry](https://img.shields.io/badge/PCF-0FAA4C?style=for-the-badge&logo=pivotaltracker&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![Tekton](https://img.shields.io/badge/Tekton-F80000?style=for-the-badge&logo=tekton&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![PowerBI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-
-#### Data Science & ML
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### Generative AI, LLMs & RAG
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-FF6F61?style=for-the-badge)
+
+**Additional expertise:** GPT-4, GPT-3, BERT, Sentence Transformers, prompt engineering, hybrid retrieval, cross-encoder reranking, Graph RAG, and RAGAS.
+
+### Machine Learning & Deep Learning
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black)
+![Optuna](https://img.shields.io/badge/Optuna-2B7AEB?style=for-the-badge)
+
+**Model evaluation & explainability:** SHAP, LIME, cross-validation, grid search, randomized search, AUC-ROC, precision, recall, and F1-score.
+
+### NLP, Computer Vision & Document AI
+
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+![OCR](https://img.shields.io/badge/OCR-546E7A?style=for-the-badge)
+
+**Additional expertise:** CNNs, LSTMs, Faster R-CNN, named entity recognition, Azure Cognitive Services, and Azure Document Intelligence.
+
+### Data Engineering & Databases
+
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+**Additional tools:** PySpark, Hadoop, SQLAlchemy, and BigQuery.
+
+### Cloud, MLOps & Deployment
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**Cloud services:** AWS SageMaker, S3, EC2, ECS, Glue, Redshift, Textract; Azure Container Instances; GCP BigQuery, Cloud Storage, and Dataflow.
+
+### Data Visualization
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 ---
-### 🍳 Outside of Work
-When I’m not coding, you’ll find me experimenting in the kitchen with Middle Eastern and Italian dishes mixed with South Indian flavors. I love the creativity that comes with cooking and often try to blend traditional recipes with new techniques.
 
-To balance things out, I enjoy lifting weights 🏋️ and keeping an active lifestyle.
+## 🎓 Education
+
+**University of Illinois Springfield, USA**  
+Master of Science in Computer Science | Aug 2024 – Dec 2025  
+*Coursework: Machine Learning, Neural Networks, Natural Language Processing, Reinforcement Learning, Advanced Databases, Data Visualization, Web Design, and Computer Networking.*
+
+**Andhra University, India**  
+Bachelor of Science in Computer Science | Jun 2017 – May 2021
 
 ---
-Let’s connect and explore how we can make an impact together! 🌟
+
+## 🔭 Current Interests
+
+I'm interested in **agentic AI, multi-step LLM workflows, advanced RAG architectures, knowledge graphs, LLM evaluation, and scalable production AI systems**. I enjoy exploring how AI can make complex enterprise data more accessible and support better decision-making.
+
 ---
-### 📬 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/varunmedi/)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/varunmedi)
-[![LeetCode](https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/varunmedi/)
-[![Email](https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:varunkumarmedi9@gmail.com)
+
+## 🍳 Outside of Work
+
+When I'm not coding, I enjoy experimenting with Middle Eastern, Italian, and South Indian cooking, blending traditional recipes with new techniques. I also enjoy strength training and maintaining an active lifestyle.
+
+---
+
+## 📬 Let's Connect
+
+I'm always open to connecting with engineers, researchers, and teams building impactful AI and machine learning solutions.
+
+**Email:** [varunaiworks@gmail.com](mailto:varunaiworks@gmail.com)  
+**LinkedIn:** [linkedin.com/in/varunmedi](https://www.linkedin.com/in/varunmedi/)  
+**GitHub:** [github.com/varunmedi](https://github.com/varunmedi)  
+**LeetCode:** [leetcode.com/u/varunmedi](https://leetcode.com/u/varunmedi/)
+
+*Building AI systems that turn complex data into meaningful, reliable insights.*
